@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.8.3
+## FIXED
+
+- Compile error on BRP (SRP package is not added).
+- Fog effect applied wrongly on transparent objects.
+
 ## 2.8.2
 ### FIXED
 - Fixed minor performance bug on URP RenderGraph, fast clouds mode, where cloud pixels where getting calculated on regions obstructed by the scene objects.
